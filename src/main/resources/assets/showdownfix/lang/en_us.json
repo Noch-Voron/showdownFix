@@ -1,0 +1,13 @@
+{
+  "itemGroup.showdownfix": "Example Mod Tab",
+  "block.showdownfix.example_block": "Example Block",
+  "item.showdownfix.example_item": "Example Item",
+
+  "showdownfix.configuration.title": "ShowdownFix Configs",
+  "showdownfix.configuration.section.showdownfix.common.toml": "ShowdownFix Configs",
+  "showdownfix.configuration.section.showdownfix.common.toml.title": "ShowdownFix Configs",
+  "showdownfix.configuration.items": "Item List",
+  "showdownfix.configuration.logDirtBlock": "Log Dirt Block",
+  "showdownfix.configuration.magicNumberIntroduction": "Magic Number Text",
+  "showdownfix.configuration.magicNumber": "Magic Number"
+}
